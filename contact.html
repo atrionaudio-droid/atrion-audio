@@ -7,28 +7,46 @@
 <title>Contact — Atrion Audio Labs</title>
 
 <meta name="description" content="Contact Atrion Audio Labs.">
-<meta name="robots" content="noindex">
+<meta name="robots" content="index, follow">
 
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 
 <style>
-.coming-soon {
-  height: 80vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+.contact-section {
+  max-width: 600px;
+  margin: 100px auto;
+  padding: 20px;
   text-align: center;
 }
-.coming-soon h1 {
-  font-size: 32px;
-  letter-spacing: 2px;
+
+.contact-section h1 {
+  margin-bottom: 20px;
 }
-.coming-soon p {
-  margin-top: 15px;
-  opacity: 0.6;
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  background: #111;
+  color: #fff;
+}
+
+.contact-form button {
+  padding: 12px;
+  border: none;
+  background: #fff;
+  color: #000;
+  cursor: pointer;
 }
 </style>
+
 </head>
 
 <body>
@@ -40,11 +58,23 @@
   </nav>
 </header>
 
-<section class="coming-soon">
-  <div>
-    <h1>CONTACT</h1>
-    <p>Page in development.</p>
-  </div>
+<section class="contact-section">
+  <h1>CONTACT</h1>
+
+  <!-- NETLIFY FORM -->
+  <form name="contact" method="POST" data-netlify="true" class="contact-form">
+    
+    <!-- required hidden input -->
+    <input type="hidden" name="form-name" value="contact">
+
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    
+    <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+
+    <button type="submit">Send Message</button>
+
+  </form>
 </section>
 
 </body>
