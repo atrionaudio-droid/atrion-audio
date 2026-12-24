@@ -1,79 +1,85 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>The Conductor — Atrion Audio Labs</title>
-
-<meta name="description" content="The Conductor is a fully differential high-speed tube preamplifier designed for absolute signal integrity and transparency.">
-<meta name="robots" content="index, follow">
-
-<meta property="og:title" content="The Conductor — Atrion Audio Labs">
-<meta property="og:description" content="Fully differential high-speed preamplifier designed for absolute transparency.">
-<meta property="og:type" content="product">
-<meta property="og:url" content="https://atrionaudio.com/products.html">
-<meta property="og:image" content="https://atrionaudio.com/images/front.png">
-
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="google-site-verification" content="3HSPnvyWQc5nVdY4McLuIhvlM4c-tNewKcqgLXDFH0s">
+  <title>Atrion Audio Labs — Preamplifiers</title>
+  <meta name="description" content="Atrion Audio Labs. Analog audio engineering with a focus on signal integrity, circuit architecture and thoughtful construction.">
+  <meta name="author" content="Atrion Audio Labs">
+  
+  <link rel="canonical" href="https://atrionaudio.com/products.html">
+  <meta property="og:title" content="Atrion Audio Labs">
+  <meta property="og:description" content="Pure by design. Precise by nature.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://atrionaudio.com/products.html">
+  <meta property="og:image" content="https://atrionaudio.com/images/hero-pcb.webp">
+  <link rel="preload" href="images/hero-pcb.webp" as="image">
+  <link rel="stylesheet" href="home.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Organization","name":"Atrion Audio Labs","url":"https://atrionaudio.com/"}
+  </script>
 </head>
+<body class="catalog-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="home-header">
+    <a class="wordmark" href="index.html">ATRION AUDIO LABS</a>
+    <nav class="home-nav" aria-label="Main navigation">
+      <a href="index.html" >Home</a>
+      <div class="dropdown">
+        <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="product-menu">Products <span aria-hidden="true" class="chevron"></span></button>
+        <div class="dropdown-menu" id="product-menu">
+          <a href="products.html">Preamplifiers</a>
+        </div>
+      </div>
+      <div class="dropdown">
+        <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="download-menu">Downloads <span aria-hidden="true" class="chevron"></span></button>
+        <div class="dropdown-menu" id="download-menu">
+          <a href="Downloads/conductor-manual.pdf" target="_blank" rel="noopener">Conductor Manual</a>
+          <a href="Downloads/Atrion-UL-1-Manual.pdf" target="_blank" rel="noopener">UL-1 Manual</a>
+        </div>
+      </div>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
 
-<body>
-
-<header>
-  <nav>
-    <a href="index.html">Home</a>
-    <a href="products.html">Products</a>
-  </nav>
-</header>
-
-<section class="product-hero">
-  <img src="images/front.png" alt="Atrion Audio Labs Conductor preamplifier front view">
-</section>
-
-<section class="product-text">
-  <h1>THE CONDUCTOR</h1>
-  <p>
-    Fully differential high-speed preamplifier.<br>
-    Designed for absolute transparency.
-  </p>
-</section>
-
-<section class="product-second">
-  <img src="images/back.png" alt="Atrion Audio Labs Conductor preamplifier rear view">
-</section>
-
-<section class="specs">
-  <h2>TECHNICAL OVERVIEW</h2>
-
-  <div class="specs-grid">
-    <div><span>Topology</span><p>Fully Differential</p></div>
-    <div><span>Tubes</span><p>4 × E88CC</p></div>
-    <div><span>Bandwidth</span><p>–3 dB @ 1 MHz</p></div>
-    <div><span>Gain</span><p>Up to 19 dB</p></div>
-    <div><span>Volume</span><p>64-step Discrete</p></div>
-    <div><span>Output</span><p>80 Ω</p></div>
-  </div>
-</section>
-
-<section class="advanced">
-  <h2>DESIGN PHILOSOPHY</h2>
-
-  <p>
-    Designed without corrective feedback, preserving timing, dynamics and spatial integrity.
-  </p>
-</section>
-
-<section class="quote">
-  <p>
-    “The purpose of this design was never to shape the music, but to remove every obstacle between the recording and the listener.”
-  </p>
-</section>
-
-<section class="product-text">
-  <a href="index.html" class="btn">BACK TO HOME</a>
-</section>
-
+<main id="catalog">
+<h1>Preamplifiers</h1>
+<div class="models">
+<a href="conductor.html">The Conductor <span aria-hidden="true">→</span></a>
+<a href="ul1.html">Atrion UL-1 <span aria-hidden="true">→</span></a>
+</div>
+</main>  <footer><small>© Atrion Audio Labs</small></footer>
+  <script>
+    const dropdowns = Array.from(document.querySelectorAll('.home-nav .dropdown'));
+    function setOpen(dropdown, open) {
+      dropdown.classList.toggle('open', open);
+      dropdown.querySelector('.nav-trigger').setAttribute('aria-expanded', String(open));
+    }
+    dropdowns.forEach(dropdown => {
+      const trigger = dropdown.querySelector('.nav-trigger');
+      trigger.addEventListener('click', () => {
+        const show = !dropdown.classList.contains('open');
+        dropdowns.forEach(item => setOpen(item, item === dropdown && show));
+      });
+      dropdown.addEventListener('keydown', event => {
+        if (event.key === 'Escape') {
+          setOpen(dropdown, false);
+          trigger.focus();
+        }
+      });
+    });
+    document.addEventListener('click', event => {
+      dropdowns.forEach(dropdown => {
+        if (!dropdown.contains(event.target)) setOpen(dropdown, false);
+      });
+    });
+    document.addEventListener('focusin', event => {
+      dropdowns.forEach(dropdown => {
+        if (!dropdown.contains(event.target)) setOpen(dropdown, false);
+      });
+    });
+  </script>
 </body>
 </html>

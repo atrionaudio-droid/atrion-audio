@@ -1,113 +1,93 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="google-site-verification" content="3HSPnvyWQc5nVdY4McLuIhvlM4c-tNewKcqgLXDFH0s">
-
-<title>Atrion Audio Labs — High-End Audio Preamplifiers</title>
-
-<meta name="description" content="Atrion Audio Labs designs high-end fully differential audio preamplifiers focused on signal purity, speed and transparency.">
-<meta name="keywords" content="high end audio, tube preamplifier, hifi, atrion audio, preamp">
-<meta name="author" content="Atrion Audio Labs">
-<meta name="robots" content="index, follow">
-
-<!-- Open Graph -->
-<meta property="og:title" content="Atrion Audio Labs">
-<meta property="og:description" content="High-end audio preamplifiers designed for absolute signal integrity.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://atrionaudio.com">
-<meta property="og:image" content="https://atrionaudio.com/images/front.png">
-
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="google-site-verification" content="3HSPnvyWQc5nVdY4McLuIhvlM4c-tNewKcqgLXDFH0s">
+  <title>Atrion Audio Labs — Analog Audio Engineering</title>
+  <meta name="description" content="Atrion Audio Labs. Analog audio engineering with a focus on signal integrity, circuit architecture and thoughtful construction.">
+  <meta name="author" content="Atrion Audio Labs">
+  
+  <link rel="canonical" href="https://atrionaudio.com/">
+  <meta property="og:title" content="Atrion Audio Labs">
+  <meta property="og:description" content="Pure by design. Precise by nature.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://atrionaudio.com/">
+  <meta property="og:image" content="https://atrionaudio.com/images/hero-pcb.webp">
+  <link rel="preload" href="images/hero-pcb.webp" as="image">
+  <link rel="stylesheet" href="home.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Organization","name":"Atrion Audio Labs","url":"https://atrionaudio.com/"}
+  </script>
 </head>
-
-<body>
-
-<header>
-  <nav>
-    <a href="index.html">Home</a>
-
-    <div class="dropdown">
-      <a href="#" onclick="toggleDropdown(event)">Products</a>
-      <div class="dropdown-menu">
-        <a href="products.html">Preamplifiers</a>
-       <a href="amplifiers.html">Amplifiers</a>
-        <a href="passive.html">Passive Preamplifiers</a>
+<body class="home-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="home-header">
+    <a class="wordmark" href="index.html">ATRION AUDIO LABS</a>
+    <nav class="home-nav" aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Home</a>
+      <div class="dropdown">
+        <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="product-menu">Products <span aria-hidden="true" class="chevron"></span></button>
+        <div class="dropdown-menu" id="product-menu">
+          <a href="products.html">Preamplifiers</a>
+        </div>
       </div>
-    </div>
-
-    <div class="dropdown">
-      <a href="#">Downloads</a>
-      <div class="dropdown-menu">
-        <a href="downloads/conductor-manual.pdf" target="_blank">Conductor Manual</a>
+      <div class="dropdown">
+        <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="download-menu">Downloads <span aria-hidden="true" class="chevron"></span></button>
+        <div class="dropdown-menu" id="download-menu">
+          <a href="Downloads/conductor-manual.pdf" target="_blank" rel="noopener">Conductor Manual</a>
+          <a href="Downloads/Atrion-UL-1-Manual.pdf" target="_blank" rel="noopener">UL-1 Manual</a>
+        </div>
       </div>
-    </div>
-    <a href="about.html">About</a>
-    <a href="contact.html">Contact</a>
-  </nav>
-</header>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
 
-<section class="hero">
-  <div class="hero-text">
-    <div class="hero-brand">ATRION AUDIO LABS</div>
-
-    <h1>
-      PURE BY DESIGN.<br>
-      <span class="thin">PRECISE BY NATURE.</span>
-    </h1>
-
-    <p>Engineered for absolute signal integrity.</p>
-  </div>
-
-  <img src="images/front.png" alt="Atrion Audio Labs Conductor preamplifier front view">
-</section>
-
-<section class="features">
-
-  <div>
-    <h3>WIDE FREQUENCY RANGE</h3>
-    <p>Full bandwidth. No limitation.</p>
-  </div>
-
-  <div>
-    <h3>ULTRA FAST RESPONSE</h3>
-    <p>Instant transient accuracy.</p>
-  </div>
-
-  <div>
-    <h3>TOTAL TRANSPARENCY</h3>
-    <p>No coloration. Pure signal.</p>
-  </div>
-
-</section>
-
-<script>
-function toggleDropdown(e) {
-  e.preventDefault();
-  const parent = e.target.parentElement;
-  parent.classList.toggle("open");
-}
-
-document.addEventListener("click", function(e) {
-  const dropdown = document.querySelector(".dropdown");
-  if (!dropdown.contains(e.target)) {
-    dropdown.classList.remove("open");
-  }
-});
-</script>
-
-<!-- SEO STRUCTURED DATA -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Atrion Audio Labs",
-  "url": "https://atrionaudio.com",
-  "logo": "https://atrionaudio.com/images/front.png"
-}
-</script>
-
+  <main id="main">
+    <section class="intro">
+      <div>
+        <a class="mobile-brand" href="index.html">ATRION AUDIO LABS</a>
+        <h1>PURE BY DESIGN.<br><span>PRECISE BY NATURE.</span></h1>
+        <p>Engineered for absolute signal integrity.</p>
+      </div>
+    </section>
+    <section class="principles" aria-label="Engineering principles">
+      <div><h2>Signal integrity</h2><p>Preserving the character of the original signal.</p></div>
+      <div><h2>Circuit architecture</h2><p>A considered approach to topology and layout.</p></div>
+      <div><h2>Engineering precision</h2><p>Attention to components and construction.</p></div>
+    </section>
+  </main>
+  <footer><small>© Atrion Audio Labs</small></footer>
+  <script>
+    const dropdowns = Array.from(document.querySelectorAll('.home-nav .dropdown'));
+    function setOpen(dropdown, open) {
+      dropdown.classList.toggle('open', open);
+      dropdown.querySelector('.nav-trigger').setAttribute('aria-expanded', String(open));
+    }
+    dropdowns.forEach(dropdown => {
+      const trigger = dropdown.querySelector('.nav-trigger');
+      trigger.addEventListener('click', () => {
+        const show = !dropdown.classList.contains('open');
+        dropdowns.forEach(item => setOpen(item, item === dropdown && show));
+      });
+      dropdown.addEventListener('keydown', event => {
+        if (event.key === 'Escape') {
+          setOpen(dropdown, false);
+          trigger.focus();
+        }
+      });
+    });
+    document.addEventListener('click', event => {
+      dropdowns.forEach(dropdown => {
+        if (!dropdown.contains(event.target)) setOpen(dropdown, false);
+      });
+    });
+    document.addEventListener('focusin', event => {
+      dropdowns.forEach(dropdown => {
+        if (!dropdown.contains(event.target)) setOpen(dropdown, false);
+      });
+    });
+  </script>
 </body>
 </html>

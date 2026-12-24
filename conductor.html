@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="google-site-verification" content="3HSPnvyWQc5nVdY4McLuIhvlM4c-tNewKcqgLXDFH0s">
+  <title>The Conductor — Atrion Audio Labs</title>
+  <meta name="description" content="Atrion Audio Labs. Analog audio engineering with a focus on signal integrity, circuit architecture and thoughtful construction.">
+  <meta name="author" content="Atrion Audio Labs">
+  
+  <link rel="canonical" href="https://atrionaudio.com/conductor.html">
+  <meta property="og:title" content="Atrion Audio Labs">
+  <meta property="og:description" content="The Conductor — Fully differential tube preamplifier">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://atrionaudio.com/conductor.html">
+  <meta property="og:image" content="https://atrionaudio.com/images/face.webp">
+  <link rel="preload" href="images/face.webp" as="image">
+  <link rel="stylesheet" href="home.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Organization","name":"Atrion Audio Labs","url":"https://atrionaudio.com/"}
+  </script>
+<link rel="stylesheet" href="conductor.css"></head>
+<body class="product">
+  <a class="skip-link" href="#conductor">Skip to content</a>
+  <header class="home-header">
+    <a class="wordmark" href="index.html">ATRION AUDIO LABS</a>
+    <nav class="home-nav" aria-label="Main navigation">
+      <a href="index.html" >Home</a>
+      <div class="dropdown">
+        <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="product-menu">Products <span aria-hidden="true" class="chevron"></span></button>
+        <div class="dropdown-menu" id="product-menu">
+          <a href="products.html">Preamplifiers</a>
+        </div>
+      </div>
+      <div class="dropdown">
+        <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="download-menu">Downloads <span aria-hidden="true" class="chevron"></span></button>
+        <div class="dropdown-menu" id="download-menu">
+          <a href="Downloads/conductor-manual.pdf" target="_blank" rel="noopener">Conductor Manual</a>
+          <a href="Downloads/Atrion-UL-1-Manual.pdf" target="_blank" rel="noopener">UL-1 Manual</a>
+        </div>
+      </div>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+<main id="conductor">
+<section><h1>THE CONDUCTOR</h1><p class="sub">Fully differential tube preamplifier</p>
+<img class="face" src="images/face.webp" width="1672" height="941" alt="The Conductor with silver front panel, volume and input controls and illuminated mute display">
+<div class="metrics"><div>Pure Class A<small>OPERATION</small></div><div>4 × E88CC<small>VACUUM TUBES</small></div><div>64 steps<small>VOLUME CONTROL</small></div><div>1 MHz<small>BANDWIDTH AT −3 dB</small></div></div></section>
+<section><h2>Circuit architecture</h2>
+<img class="inside" src="images/inside.webp" width="1860" height="846" alt="Internal layout showing the four tubes and central relay board">
+<div class="pair"><div><h3>The signal path</h3><p>Four E88CC tubes operate in pure Class A. The fully differential circuit uses neither local nor global negative feedback. Its linearity depends on the circuit topology and the operating point of each tube.</p></div>
+<div><h3>Volume control</h3><p>A discrete attenuator sets the listening level in 64 steps. You can adjust the volume and select one of three sources from the front panel or the remote control.</p></div>
+<div><h3>Power supply</h3><p>The power supply keeps the voltage references independent of the audio signal. This keeps the tubes at stable operating points as the music moves from quiet passages to loud peaks.</p></div>
+<div><h3>Matching the source</h3><p>Three internal gain settings allow the preamplifier to be matched to the output level of the source. The recommended starting point is 19 dB. See the manual for configuration and safety information.</p></div></div></section>
+<section class="connections"><img src="images/rear.webp" loading="lazy" width="1641" height="959" alt="Rear panel with three pairs of XLR and RCA inputs and a pair of XLR outputs">
+<div><h3>Connections</h3><p>Each of the three stereo inputs accepts a balanced XLR or single-ended RCA source. A pair of balanced XLR outputs feeds the power amplifier. For RCA sources, follow the connection instructions in the manual.</p><a href="Downloads/conductor-manual.pdf" target="_blank" rel="noopener">User manual (PDF) ↓</a></div></section>
+<section><h2>Technical specifications</h2><dl class="facts">
+<div><dt>Input impedance</dt><dd>50 kΩ</dd></div><div><dt>Output impedance</dt><dd>80 Ω</dd></div>
+<div><dt>Gain (internal switches)</dt><dd>5 / 12 / 19 dB</dd></div><div><dt>Frequency response</dt><dd>−3 dB at 1 MHz</dd></div></dl></section>
+<section><h3>Designer’s note</h3><blockquote>“The purpose of this design was never to shape the music, but to remove every possible obstacle between the recording and the listener.”</blockquote><a href="products.html">← Preamplifiers</a></section></main>
+<footer><small>© Atrion Audio Labs</small></footer>
+  <script>
+    const dropdowns = Array.from(document.querySelectorAll('.home-nav .dropdown'));
+    function setOpen(dropdown, open) {
+      dropdown.classList.toggle('open', open);
+      dropdown.querySelector('.nav-trigger').setAttribute('aria-expanded', String(open));
+    }
+    dropdowns.forEach(dropdown => {
+      const trigger = dropdown.querySelector('.nav-trigger');
+      trigger.addEventListener('click', () => {
+        const show = !dropdown.classList.contains('open');
+        dropdowns.forEach(item => setOpen(item, item === dropdown && show));
+      });
+      dropdown.addEventListener('keydown', event => {
+        if (event.key === 'Escape') {
+          setOpen(dropdown, false);
+          trigger.focus();
+        }
+      });
+    });
+    document.addEventListener('click', event => {
+      dropdowns.forEach(dropdown => {
+        if (!dropdown.contains(event.target)) setOpen(dropdown, false);
+      });
+    });
+    document.addEventListener('focusin', event => {
+      dropdowns.forEach(dropdown => {
+        if (!dropdown.contains(event.target)) setOpen(dropdown, false);
+      });
+    });
+  </script>
+</body>
+</html>
